@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Futuro — Planejamento pessoal e profissional</title>
+<style>
+:root{--bg:#f5f6f2;--panel:#fff;--ink:#23342e;--muted:#75827b;--green:#315b4b;--sage:#dce8df;--line:#e7ebe6;--terra:#c47e61;--gold:#d6b66b;--shadow:0 8px 28px #253c3010}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{display:flex;min-height:100vh}.sidebar{width:245px;background:#243d33;color:#f7faf7;padding:25px 16px;position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;z-index:5}.brand{font-size:21px;font-weight:750;letter-spacing:-.6px;padding:5px 12px 26px}.brand span{display:block;font-size:11px;color:#b9c9bf;font-weight:450;letter-spacing:1.6px;text-transform:uppercase;margin-top:3px}.navlabel{font-size:10px;letter-spacing:1.5px;color:#9fb5a8;padding:13px 12px 7px;text-transform:uppercase}.nav button{width:100%;border:0;background:transparent;color:#dce8df;text-align:left;padding:10px 12px;border-radius:10px;margin:2px 0;display:flex;gap:11px;align-items:center;font-size:13px}.nav button.active,.nav button:hover{background:#3b594b;color:white}.nav .ico{width:19px;text-align:center;font-size:16px}.sidefoot{margin-top:auto;padding:14px 12px;color:#a9bcb0;font-size:11px;border-top:1px solid #ffffff20}.main{margin-left:245px;width:calc(100% - 245px);padding:30px clamp(18px,4vw,55px) 60px;max-width:1600px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:28px}.eyebrow{color:var(--terra);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}.top h1{font-size:28px;letter-spacing:-.8px;margin:3px 0}.sub{color:var(--muted);font-size:13px}.date{font-size:12px;color:var(--muted);background:#fff;padding:9px 13px;border:1px solid var(--line);border-radius:30px}.page{display:none}.page.active{display:block}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:var(--shadow)}.statlabel{color:var(--muted);font-size:12px}.statvalue{font-size:27px;font-weight:750;letter-spacing:-1px;margin:6px 0 1px}.statnote{font-size:11px;color:var(--muted)}.layout2{grid-template-columns:1.35fr 1fr}.layout3{grid-template-columns:repeat(3,minmax(0,1fr))}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:25px 0 12px}.sectionhead h2{font-size:17px;margin:0;letter-spacing:-.3px}.sectionhead p{font-size:12px;color:var(--muted);margin:3px 0 0}.btn{border:0;background:var(--green);color:#fff;padding:9px 14px;border-radius:9px;font-size:12px;font-weight:650}.btn:hover{background:#244638}.btn.light{background:var(--sage);color:var(--green)}.btn.ghost{background:#f3f5f2;color:var(--ink)}.btn.small{padding:6px 10px;font-size:11px}.progress{height:8px;background:#edf1ed;border-radius:10px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:var(--green);border-radius:10px}.muted{color:var(--muted)}.tag{display:inline-block;padding:4px 8px;border-radius:20px;background:var(--sage);color:var(--green);font-size:10px;font-weight:700}.tag.terra{background:#f6e9e2;color:#995d45}.tag.gold{background:#f7f0dd;color:#92752f}.task{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}.task input{accent-color:var(--green);margin-top:4px}.task strong{display:block;font-size:13px}.task small{color:var(--muted);font-size:11px}.barrow{display:flex;align-items:center;gap:12px;margin:13px 0}.barrow label{width:105px;font-size:12px;color:var(--muted)}.barrow .progress{flex:1;margin:0}.barrow b{font-size:11px;width:32px;text-align:right}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:left;color:var(--muted);font-weight:600;padding:11px 9px;border-bottom:1px solid var(--line);white-space:nowrap}td{padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child td{border:0}.formrow{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.field{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 11px;color:var(--ink);min-width:0;flex:1;font-size:12px}.field:focus{outline:2px solid #c4d8ca;border-color:#8aa995}.field.full{width:100%;flex:auto}.item{border:1px solid var(--line);border-radius:12px;padding:15px;margin:9px 0}.itemtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.item h3{font-size:14px;margin:0 0 4px}.item p{font-size:12px;color:var(--muted);margin:4px 0}.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.chip{font-size:10px;background:#f3f5f2;padding:4px 7px;border-radius:6px;color:#59675f}.week{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.day{background:#f8faf7;border:1px solid var(--line);border-radius:10px;padding:11px;min-height:135px}.day b{font-size:12px}.day p{font-size:11px;color:var(--muted);margin:8px 0}.day span{font-size:10px;color:var(--green);font-weight:700}.empty{padding:25px;text-align:center;color:var(--muted);font-size:12px}.timeline{border-left:2px solid #dbe6de;margin:10px 0 0 8px;padding-left:20px}.milestone{position:relative;padding:0 0 19px}.milestone:before{content:"";position:absolute;left:-26px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--terra);border:3px solid #f5f6f2}.milestone b{font-size:13px}.milestone p{font-size:11px;color:var(--muted);margin:3px 0}.note{background:#f8f2e6;border:1px solid #eee2c8;color:#75633c;padding:12px 14px;border-radius:10px;font-size:11px;margin-top:12px}.mobilehead{display:none}
+@media(max-width:900px){.sidebar{width:205px}.main{margin-left:205px;width:calc(100% - 205px);padding:24px 20px}.stats{grid-template-columns:repeat(2,1fr)}.layout2{grid-template-columns:1fr}.week{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:620px){.sidebar{position:fixed;inset:auto 0 0;width:100%;height:68px;padding:5px 8px;display:block}.brand,.navlabel,.sidefoot{display:none}.nav{display:flex;justify-content:space-around;overflow:auto}.nav button{width:auto;min-width:54px;padding:8px 7px;display:flex;flex-direction:column;gap:2px;font-size:9px;margin:0}.nav .ico{font-size:17px}.main{margin:0;width:100%;padding:22px 15px 90px}.top{align-items:flex-start}.top h1{font-size:24px}.date{display:none}.stats{gap:9px}.card{padding:15px}.statvalue{font-size:23px}.layout3{grid-template-columns:1fr}.week{grid-template-columns:repeat(2,1fr)}.sectionhead{align-items:flex-start}.sectionhead .btn{white-space:nowrap}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand">meu futuro<span>planejamento & evolução</span></div>
+  <nav class="nav">
+    <div class="navlabel">Visão geral</div>
+    <button class="active" data-page="inicio"><span class="ico">⌂</span>Início</button>
+    <button data-page="propostas"><span class="ico">✧</span>Minhas propostas</button>
+    <button data-page="objetivos"><span class="ico">◎</span>Meus objetivos</button>
+    <div class="navlabel">Carreira</div>
+    <button data-page="cargos"><span class="ico">▤</span>Cargos para conhecer</button>
+    <button data-page="concursos"><span class="ico">⚑</span>Concursos bancários</button>
+    <button data-page="certificacoes"><span class="ico">◇</span>Certificações</button>
+    <button data-page="tecnico"><span class="ico">⌘</span>Plano técnico</button>
+    <div class="navlabel">Execução</div>
+    <button data-page="estudos"><span class="ico">▦</span>Estudos</button>
+    <button data-page="portfolio"><span class="ico">▣</span>CV & portfólio</button>
+    <button data-page="linha"><span class="ico">↗</span>Linha do tempo</button>
+    <button data-page="evolucao"><span class="ico">◷</span>Minha evolução</button>
+  </nav>
+  <div class="sidefoot">Seu futuro é construído no presente.<br>Seus dados ficam salvos neste navegador.</div>
+</aside>
+<main class="main">
+<header class="top"><div><div class="eyebrow">Seu espaço de planejamento</div><h1 id="pageTitle">Bom dia. Vamos construir?</h1><div class="sub" id="pageSub">Um passo consistente de cada vez.</div></div><div class="date" id="today"></div></header>
+
+<section class="page active" id="inicio">
+ <div class="grid stats">
+  <div class="card"><div class="statlabel">Horas de estudo / semana</div><div class="statvalue" id="hoursStat">0h</div><div class="statnote">Meta inicial: 12 horas</div></div>
+  <div class="card"><div class="statlabel">Objetivos em andamento</div><div class="statvalue" id="goalStat">0</div><div class="statnote">Metas que você está construindo</div></div>
+  <div class="card"><div class="statlabel">Projetos no portfólio</div><div class="statvalue" id="projectStat">0</div><div class="statnote">Ideias e entregas práticas</div></div>
+  <div class="card"><div class="statlabel">Progresso geral</div><div class="statvalue" id="overallStat">0%</div><div class="statnote">Média dos seus objetivos</div></div>
+ </div>
+ <div class="grid layout2">
+  <div class="card"><div class="sectionhead" style="margin-top:0"><div><h2>Foco desta fase</h2><p>Dezembro/2026 — março/2027</p></div><span class="tag">Fundamentos</span></div>
+   <div class="task"><span class="tag">01</span><div><strong>Construir base em dados</strong><small>SQL, Excel e raciocínio analítico.</small></div></div>
+   <div class="task"><span class="tag">02</span><div><strong>Manter a graduação em ADS</strong><small>Conectar conteúdos da faculdade a projetos práticos.</small></div></div>
+   <div class="task"><span class="tag">03</span><div><strong>Preparação para concursos</strong><small>Português, matemática/raciocínio lógico e informática.</small></div></div>
+   <div class="note">Estratégia: tecnologia e análise de dados como trilha principal; mercado financeiro como especialização; concursos como oportunidade paralela. Ajuste o foco quando um edital real for publicado.</div>
+  </div>
+  <div class="card"><div class="sectionhead" style="margin-top:0"><div><h2>Progresso dos objetivos</h2><p>Acompanhe suas prioridades</p></div><button class="btn light small" onclick="showPage('objetivos')">Ver todos</button></div><div id="goalOverview"></div></div>
+ </div>
+ <div class="sectionhead"><div><h2>Plano semanal sugerido</h2><p>12 horas distribuídas em seis dias</p></div><button class="btn light small" onclick="showPage('estudos')">Editar rotina</button></div>
+ <div class="card"><div class="week" id="weekPreview"></div></div>
+</section>
+
+<section class="page" id="propostas">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Minhas propostas</h2><p>Ideias, decisões e compromissos com seu futuro.</p></div><button class="btn" onclick="addProposal()">+ Nova proposta</button></div>
+ <div class="grid layout2"><div class="card"><h2 style="font-size:15px">Direção profissional atual</h2><p class="muted" style="font-size:12px">Desenvolver uma carreira em tecnologia e dados, buscando oportunidades no setor financeiro e acompanhando concursos compatíveis com a formação.</p><div class="chips"><span class="chip">ADS</span><span class="chip">Análise de dados</span><span class="chip">Setor financeiro</span><span class="chip">Concursos</span></div></div><div class="card"><h2 style="font-size:15px">Critérios para decidir</h2><div class="task"><span>✓</span><div><strong>Potencial de crescimento</strong><small>Aprendizado e evolução salarial.</small></div></div><div class="task"><span>✓</span><div><strong>Compatibilidade com ADS</strong><small>Construir experiência técnica real.</small></div></div><div class="task"><span>✓</span><div><strong>Estabilidade e qualidade de vida</strong><small>Avaliar rotina, benefícios e perspectivas.</small></div></div></div></div>
+ <div class="sectionhead"><div><h2>Minhas ideias e decisões</h2><p>Registre possibilidades para avaliar com calma.</p></div></div><div class="card" id="proposalList"></div>
+</section>
+
+<section class="page" id="objetivos">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Meus objetivos</h2><p>Transforme intenção em metas acompanháveis.</p></div><button class="btn" onclick="addGoal()">+ Novo objetivo</button></div>
+ <div class="grid layout3" id="goalCards"></div>
+</section>
+
+<section class="page" id="cargos">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Cargos para conhecer</h2><p>Possíveis caminhos em dados, tecnologia e instituições financeiras.</p></div></div>
+ <div class="grid layout2">
+ <div class="card"><div class="itemtop"><h3>Analista de Dados Jr.</h3><span class="tag">Prioridade alta</span></div><p>Organiza, consulta e interpreta dados para apoiar decisões.</p><div class="chips"><span class="chip">SQL</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Estatística</span></div><p><b>Como se preparar:</b> pratique consultas SQL, construa dashboards e explique conclusões de dados.</p></div>
+ <div class="card"><h3>Analista de BI Jr.</h3><p>Cria indicadores, relatórios e painéis para áreas de negócio.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">SQL</span></div><p><b>Como se preparar:</b> desenvolva um painel com indicadores financeiros e documente as decisões que ele permite tomar.</p></div>
+ <div class="card"><h3>Analista de Risco / Crédito</h3><p>Analisa dados e indicadores para apoiar decisões de crédito e gestão de risco.</p><div class="chips"><span class="chip">Estatística</span><span class="chip">Excel</span><span class="chip">Python</span><span class="chip">Finanças</span></div><p><b>Como se preparar:</b> estude fundamentos de crédito, probabilidade e análise exploratória de dados.</p></div>
+ <div class="card"><h3>Analista de Fraudes</h3><p>Investiga padrões atípicos e apoia a prevenção de transações fraudulentas.</p><div class="chips"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Estatística</span></div><p><b>Como se preparar:</b> explore dados sintéticos, identifique anomalias e aprenda métricas de classificação.</p></div>
+ <div class="card"><h3>Analista de Negócios</h3><p>Traduz necessidades das áreas em requisitos, processos e soluções.</p><div class="chips"><span class="chip">Requisitos</span><span class="chip">Processos</span><span class="chip">Comunicação</span></div><p><b>Como se preparar:</b> pratique mapeamento de processos, histórias de usuário e documentação funcional.</p></div>
+ <div class="card"><h3>Analista de TI / Dados em banco público</h3><p>Atua em tecnologia, sistemas, dados ou infraestrutura conforme o cargo e o edital.</p><div class="chips"><span class="chip">ADS</span><span class="chip">Banco de dados</span><span class="chip">Segurança</span></div><p><b>Como se preparar:</b> compare requisitos de escolaridade e conteúdo programático de cada edital.</p></div>
+ </div>
+ <div class="note">Importante: títulos e atribuições variam entre empresas e órgãos. Confira sempre requisitos de formação, experiência e conhecimentos na descrição oficial da vaga ou no edital.</div>
+</section>
+
+<section class="page" id="concursos">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Concursos bancários</h2><p>Mapa de oportunidades para monitorar — sem datas presumidas.</p></div><button class="btn" onclick="addContest()">+ Adicionar concurso</button></div>
+ <div class="card"><div class="tablewrap"><table><thead><tr><th>Instituição</th><th>Área/cargo a monitorar</th><th>Escolaridade</th><th>Edital / inscrição</th><th>Status</th></tr></thead><tbody id="contestRows"></tbody></table></div><div class="note">Datas e previsões só devem ser preenchidas após confirmação em fonte oficial. A graduação tecnológica em ADS pode ser aceita em alguns cargos e não em outros: verifique o requisito literal do edital.</div></div>
+ <div class="sectionhead"><div><h2>Como estudar para concursos</h2></div></div><div class="grid layout3">
+ <div class="card"><h3 style="font-size:14px">Base comum</h3><p class="muted" style="font-size:12px">Português, matemática/raciocínio lógico, informática e interpretação de texto.</p></div>
+ <div class="card"><h3 style="font-size:14px">Ciclo de estudos</h3><p class="muted" style="font-size:12px">Teoria curta, questões, revisão espaçada e registro dos erros.</p></div>
+ <div class="card"><h3 style="font-size:14px">Quando sair o edital</h3><p class="muted" style="font-size:12px">Escolha um concurso principal e reorganize o ciclo pelo conteúdo e peso das matérias.</p></div></div>
+</section>
+
+<section class="page" id="certificacoes">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Certificações recomendadas</h2><p>Escolha credenciais alinhadas ao cargo — não acumule certificados sem aplicação.</p></div></div>
+ <div class="grid layout2">
+ <div class="card"><span class="tag">Mais alinhada a dados</span><h3>Microsoft PL-300 — Power BI Data Analyst</h3><p>Certificação voltada a preparar, modelar, visualizar e analisar dados no Power BI.</p><p><b>Estude:</b> Power Query, modelagem, DAX, visualização e publicação.</p><p class="muted">Prioridade sugerida: depois de construir pelo menos um dashboard completo.</p></div>
+ <div class="card"><span class="tag gold">Conforme objetivo</span><h3>ANBIMA — CPA / C-Pro</h3><p>Certificações ligadas ao mercado financeiro e às atividades profissionais abrangidas pelas regras da ANBIMA.</p><p><b>Estude:</b> produtos financeiros, suitability, riscos e regulação, conforme a certificação escolhida.</p><p class="muted">Para uma trilha de dados, não é necessariamente o primeiro investimento. Confirme regras e estrutura vigentes no site oficial da ANBIMA.</p></div>
+ </div>
+ <div class="note">Antes de pagar por uma prova, confira o conteúdo atualizado, pré-requisitos, validade e custos no site oficial da instituição certificadora. Para vagas de dados, projetos e domínio técnico costumam ser fundamentais.</div>
+</section>
+
+<section class="page" id="tecnico">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Plano de desenvolvimento técnico</h2><p>Sequência sugerida para construir fundamentos e evidências práticas.</p></div></div>
+ <div id="techList"></div>
+</section>
+
+<section class="page" id="estudos">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Minha rotina de estudos</h2><p>Meta inicial de 2 horas por dia, seis dias por semana.</p></div><button class="btn" onclick="addStudy()">+ Nova sessão</button></div>
+ <div class="card"><div class="week" id="weekGrid"></div></div>
+ <div class="sectionhead"><div><h2>Registro de sessões</h2><p>Marque o que foi concluído para acompanhar suas horas.</p></div></div>
+ <div class="card" id="studyList"></div>
+</section>
+
+<section class="page" id="portfolio">
+ <div class="sectionhead" style="margin-top:0"><div><h2>CV & portfólio</h2><p>Projetos práticos que demonstram suas habilidades.</p></div><button class="btn" onclick="addProject()">+ Novo projeto</button></div>
+ <div class="grid layout2" id="projectCards"></div>
+ <div class="note">Use dados públicos ou sintéticos. Não inclua informações pessoais, bancárias ou confidenciais de clientes reais. No currículo, descreva o problema, as ferramentas usadas e o resultado demonstrável.</div>
+</section>
+
+<section class="page" id="linha">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Linha do tempo</h2><p>Uma visão de evolução para os próximos 24 meses.</p></div></div>
+ <div class="card"><div class="timeline">
+ <div class="milestone"><b>Dez/2026 — Mar/2027 · Fundamentos</b><p>Organizar rotina, avançar em ADS, aprender SQL e Excel e iniciar base de concursos.</p></div>
+ <div class="milestone"><b>Abr/2027 — Jun/2027 · Ferramentas de dados</b><p>Power BI, fundamentos de Python e primeiro projeto de análise.</p></div>
+ <div class="milestone"><b>Jul/2027 — Set/2027 · Portfólio</b><p>Publicar projetos, preparar currículo para vagas de entrada e acompanhar editais.</p></div>
+ <div class="milestone"><b>Out/2027 — Dez/2027 · Direcionamento</b><p>Escolher uma trilha prioritária de vaga ou concurso conforme oportunidades reais.</p></div>
+ <div class="milestone"><b>Jan/2028 — Jun/2028 · Aprofundamento</b><p>Estatística, Python aplicado, dados financeiros e preparação direcionada.</p></div>
+ <div class="milestone"><b>Jul/2028 — Dez/2028 · Consolidação</b><p>Buscar progressão, experiência relevante e especialização técnica.</p></div>
+ </div></div>
+</section>
+
+<section class="page" id="evolucao">
+ <div class="sectionhead" style="margin-top:0"><div><h2>Minha evolução</h2><p>Revisão honesta: o que avancei, o que travou e qual é o próximo passo.</p></div></div>
+ <div class="grid layout2"><div class="card"><h3 style="font-size:15px">Resumo do progresso</h3><div id="evolutionSummary"></div></div><div class="card"><h3 style="font-size:15px">Revisão pessoal</h3><label class="muted" style="font-size:11px">O que funcionou nesta semana?</label><textarea class="field full" id="reflectionGood" rows="3" placeholder="Registre suas vitórias e aprendizados..."></textarea><label class="muted" style="font-size:11px;display:block;margin-top:10px">O que precisa melhorar?</label><textarea class="field full" id="reflectionImprove" rows="3" placeholder="Identifique obstáculos sem se julgar..."></textarea><button class="btn" style="margin-top:10px" onclick="saveReflections()">Salvar reflexão</button><div id="reflectionSaved" class="muted" style="font-size:11px;margin-top:8px"></div></div></div>
+</section>
+</main>
+</div>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const defaults={
+goals:[{id:1,title:"Dominar SQL básico",detail:"Consultas, filtros, junções e agregações.",progress:10,area:"Tecnologia"},{id:2,title:"Evoluir no curso de ADS",detail:"Manter consistência e aplicar o conteúdo.",progress:15,area:"Formação"},{id:3,title:"Construir portfólio de dados",detail:"Publicar projetos bem documentados.",progress:0,area:"Carreira"},{id:4,title:"Preparação para concursos",detail:"Criar base comum e acompanhar editais.",progress:5,area:"Concursos"}],
+proposals:[{id:1,title:"Trilha principal: dados no setor financeiro",detail:"Buscar funções de análise de dados, BI ou risco em instituições financeiras.",status:"Em avaliação"},{id:2,title:"Concursos como trilha paralela",detail:"Preparar matérias comuns sem dispersar o foco técnico.",status:"Planejada"}],
+contests:[["Banco Central","Área de tecnologia / dados","Conferir edital","A confirmar","Monitorar"],["Banrisul","Escriturário / tecnologia (conforme edital)","Conferir edital","A confirmar","Monitorar"],["Banco do Brasil","Agente Comercial / TI (conforme edital)","Conferir edital","A confirmar","Monitorar"],["Caixa Econômica Federal","Técnico Bancário / TI (conforme edital)","Conferir edital","A confirmar","Monitorar"],["BNDES","Área profissional / tecnologia (conforme edital)","Conferir edital","A confirmar","Monitorar"]],
+studies:[["Segunda","SQL + Português",2],["Terça","Excel/Power BI + Matemática",2],["Quarta","Python + conhecimentos bancários",2],["Quinta","SQL prático + informática/legislação",2],["Sexta","Power BI + Matemática",2],["Sábado","Projeto prático + revisão",2]],
+projects:[{id:1,title:"Dashboard de desempenho bancário",detail:"Painel com indicadores fictícios de receitas, custos, carteira e evolução mensal.",tools:"Excel · Power BI",progress:0},{id:2,title:"Análise de crédito com dados sintéticos",detail:"Explorar perfil de clientes, inadimplência e variáveis associadas ao risco.",tools:"SQL · Python",progress:0},{id:3,title:"Detecção de transações atípicas",detail:"Investigar padrões incomuns em uma base inteiramente sintética.",tools:"Python · Estatística",progress:0}]
+};
+let data;try{data=JSON.parse(localStorage.getItem("meuFuturoData"))||defaults}catch(e){data=defaults}
+function save(){localStorage.setItem("meuFuturoData",JSON.stringify(data));renderAll()}
+function showPage(id){$$(".page").forEach(p=>p.classList.toggle("active",p.id===id));$$(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));const names={inicio:["Bom dia. Vamos construir?","Um passo consistente de cada vez."],propostas:["Minhas propostas","Decisões conscientes para sua vida profissional."],objetivos:["Meus objetivos","Metas claras, acompanhadas com consistência."],cargos:["Cargos para conhecer","Explore possibilidades antes de escolher uma especialização."],concursos:["Concursos bancários","Acompanhe oportunidades e confirme informações oficiais."],certificacoes:["Certificações","Invista em credenciais com intenção."],tecnico:["Plano técnico","Aprenda, pratique e demonstre."],estudos:["Minha rotina de estudos","Constância sustentável vale mais do que intensidade ocasional."],portfolio:["CV & portfólio","Transforme aprendizado em evidência prática."],linha:["Linha do tempo","Planejamento flexível para os próximos 24 meses."],evolucao:["Minha evolução","Revise o processo e ajuste a rota."]};$("#pageTitle").textContent=names[id][0];$("#pageSub").textContent=names[id][1];window.scrollTo(0,0)}
+$$(".nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+function addGoal(){let title=prompt("Qual é o objetivo?");if(!title)return;let detail=prompt("Como você vai medir ou desenvolver esse objetivo?")||"";data.goals.push({id:Date.now(),title,detail,progress:0,area:"Pessoal"});save()}
+function addProposal(){let title=prompt("Nome da proposta ou ideia:");if(!title)return;let detail=prompt("Descreva a ideia:")||"";data.proposals.push({id:Date.now(),title,detail,status:"Em avaliação"});save()}
+function addContest(){let name=prompt("Instituição:");if(!name)return;let role=prompt("Cargo ou área a monitorar:")||"A definir";data.contests.push([name,role,"Conferir edital","A confirmar","Monitorar"]);save()}
+function addProject(){let title=prompt("Nome do projeto:");if(!title)return;let detail=prompt("O que você pretende demonstrar?")||"";let tools=prompt("Ferramentas:")||"";data.projects.push({id:Date.now(),title,detail,tools,progress:0});save()}
+function addStudy(){let day=prompt("Dia da semana:");if(!day)return;let subject=prompt("O que você vai estudar?")||"Estudo livre";let hours=Number(prompt("Quantas horas?", "2"))||1;data.studies.push([day,subject,hours,false]);save()}
+function renderAll(){renderGoals();renderProposals();renderContests();renderStudies();renderProjects();renderTech();renderDashboard();renderEvolution()}
+function renderGoals(){let el=$("#goalCards");el.innerHTML=data.goals.map(g=>`<div class="card"><div class="itemtop"><span class="tag">${esc(g.area)}</span><button class="btn ghost small" onclick="del('goals',${g.id})">Excluir</button></div><h3 style="font-size:15px;margin:12px 0 4px">${esc(g.title)}</h3><p class="muted" style="font-size:12px">${esc(g.detail)}</p><div class="progress"><span style="width:${g.progress}%"></span></div><div class="itemtop"><small class="muted">Progresso</small><b>${g.progress}%</b></div><input aria-label="Progresso de ${esc(g.title)}" type="range" min="0" max="100" value="${g.progress}" style="width:100%;accent-color:var(--green)" oninput="updateProgress('goals',${g.id},this.value)"></div>`).join("")||'<div class="empty">Adicione seu primeiro objetivo.</div>';$("#goalOverview").innerHTML=data.goals.slice(0,4).map(g=>`<div class="barrow"><label>${esc(g.title)}</label><div class="progress"><span style="width:${g.progress}%"></span></div><b>${g.progress}%</b></div>`).join("")||'<div class="empty">Nenhum objetivo cadastrado.</div>'}
+function renderProposals(){$("#proposalList").innerHTML=data.proposals.map(p=>`<div class="item"><div class="itemtop"><div><h3>${esc(p.title)}</h3><p>${esc(p.detail)}</p></div><button class="btn ghost small" onclick="del('proposals',${p.id})">Excluir</button></div><div class="chips"><span class="chip">${esc(p.status)}</span></div></div>`).join("")||'<div class="empty">Nenhuma proposta registrada.</div>'}
+function renderContests(){$("#contestRows").innerHTML=data.contests.map((c,i)=>`<tr><td><b>${esc(c[0])}</b></td><td>${esc(c[1])}</td><td>${esc(c[2])}</td><td>${esc(c[3])}</td><td><span class="tag gold">${esc(c[4])}</span> <button class="btn ghost small" onclick="delContest(${i})">×</button></td></tr>`).join("")}
+function renderStudies(){let week=$("#weekGrid");week.innerHTML=data.studies.slice(0,6).map(s=>`<div class="day"><b>${esc(s[0])}</b><p>${esc(s[1])}</p><span>${s[2]}h planejadas</span></div>`).join("");$("#studyList").innerHTML=data.studies.map((s,i)=>`<div class="task"><input type="checkbox" ${s[3]?"checked":""} onchange="toggleStudy(${i},this.checked)"><div style="flex:1"><strong>${esc(s[0])} — ${esc(s[1])}</strong><small>${s[2]} hora(s) · ${s[3]?"Concluído":"Pendente"}</small></div><button class="btn ghost small" onclick="delStudy(${i})">Excluir</button></div>`).join("")||'<div class="empty">Adicione sessões de estudo.</div>'}
+function renderProjects(){$("#projectCards").innerHTML=data.projects.map(p=>`<div class="card"><div class="itemtop"><span class="tag">Projeto</span><button class="btn ghost small" onclick="del('projects',${p.id})">Excluir</button></div><h3 style="font-size:15px;margin:12px 0 4px">${esc(p.title)}</h3><p class="muted" style="font-size:12px">${esc(p.detail)}</p><div class="chips"><span class="chip">${esc(p.tools)}</span></div><div class="progress"><span style="width:${p.progress}%"></span></div><div class="itemtop"><small class="muted">Andamento</small><b>${p.progress}%</b></div><input type="range" min="0" max="100" value="${p.progress}" style="width:100%;accent-color:var(--green)" oninput="updateProgress('projects',${p.id},this.value)"></div>`).join("")||'<div class="empty">Adicione um projeto.</div>'}
+function renderTech(){let items=[["SQL","Consultas SELECT, filtros, JOIN, GROUP BY e subconsultas.","Pratique em bases de dados abertas."],["Excel","Fórmulas, tabelas dinâmicas, limpeza e análise.","Monte relatórios e indicadores."],["Power BI","Power Query, modelagem, DAX e visualização.","Construa um dashboard completo."],["Python","Lógica, pandas, leitura e tratamento de dados.","Faça análise exploratória de uma base."],["Estatística","Média, mediana, dispersão, probabilidade e correlação.","Interprete resultados sem confundir correlação e causalidade."],["Domínio financeiro","Produtos bancários, crédito, risco e indicadores.","Conecte conceitos financeiros a projetos de dados."]];$("#techList").innerHTML=items.map((x,i)=>`<div class="item"><div class="itemtop"><div><h3>${i+1}. ${x[0]}</h3><p>${x[1]}</p><p><b>Prática:</b> ${x[2]}</p></div><span class="tag">${i<2?"Começar agora":i<4?"Próxima etapa":"Aprofundar"}</span></div></div>`).join("")}
+function renderDashboard(){let hours=data.studies.reduce((a,s)=>a+(Number(s[2])||0),0);let avg=data.goals.length?Math.round(data.goals.reduce((a,g)=>a+g.progress,0)/data.goals.length):0;$("#hoursStat").textContent=hours+"h";$("#goalStat").textContent=data.goals.length;$("#projectStat").textContent=data.projects.length;$("#overallStat").textContent=avg+"%";$("#weekPreview").innerHTML=data.studies.slice(0,6).map(s=>`<div class="day"><b>${esc(s[0])}</b><p>${esc(s[1])}</p><span>${s[2]}h</span></div>`).join("")}
+function renderEvolution(){let done=data.studies.filter(s=>s[3]).reduce((a,s)=>a+Number(s[2]),0);$("#evolutionSummary").innerHTML=`<div class="statvalue">${done}h</div><div class="statnote">Horas de sessões concluídas registradas</div><div class="progress"><span style="width:${Math.min(100,done/12*100)}%"></span></div><p class="muted" style="font-size:12px">${data.studies.filter(s=>s[3]).length} de ${data.studies.length} sessões marcadas como concluídas.</p><p class="muted" style="font-size:12px">Progresso médio dos objetivos: ${data.goals.length?Math.round(data.goals.reduce((a,g)=>a+g.progress,0)/data.goals.length):0}%</p>`}
+function updateProgress(type,id,value){let x=data[type].find(o=>o.id===id);if(x){x.progress=Number(value);localStorage.setItem("meuFuturoData",JSON.stringify(data));renderDashboard();renderEvolution();if(type==="goals")renderGoals();else renderProjects()}}
+function del(type,id){if(confirm("Excluir este item?")){data[type]=data[type].filter(x=>x.id!==id);save()}}
+function delContest(i){if(confirm("Excluir este concurso?")){data.contests.splice(i,1);save()}}
+function delStudy(i){if(confirm("Excluir esta sessão?")){data.studies.splice(i,1);save()}}
+function toggleStudy(i,v){data.studies[i][3]=v;save()}
+function saveReflections(){localStorage.setItem("meuFuturoGood",$("#reflectionGood").value);localStorage.setItem("meuFuturoImprove",$("#reflectionImprove").value);$("#reflectionSaved").textContent="Reflexão salva neste navegador."}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("#today").textContent=new Date().toLocaleDateString("pt-BR",{weekday:"short",day:"2-digit",month:"short",year:"numeric"});
+$("#reflectionGood").value=localStorage.getItem("meuFuturoGood")||"";$("#reflectionImprove").value=localStorage.getItem("meuFuturoImprove")||"";
+renderAll();
+</script>
+</body></html>
